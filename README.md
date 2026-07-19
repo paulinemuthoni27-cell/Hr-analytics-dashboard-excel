@@ -92,6 +92,15 @@ The dashboard includes slicers that allow users to filter all charts simultaneou
 - Job satisfaction appears to influence employee retention.
 
 ---
+## Business Impact
+
+This dashboard enables HR managers to:
+
+- Monitor employee attrition across multiple dimensions.
+- Identify departments and job roles with high turnover.
+- Explore the relationship between overtime and attrition.
+- Support evidence-based workforce planning.
+- Improve employee retention strategies through data-driven insights.
 
 ## 📸 Dashboard Preview
 
